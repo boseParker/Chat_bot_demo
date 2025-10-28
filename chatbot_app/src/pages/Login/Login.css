@@ -1,0 +1,168 @@
+/* General container */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  padding: 20px;
+}
+
+/* Card style */
+.auth-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 380px;
+  padding: 30px;
+  text-align: center;
+  animation: fadeIn 0.5s ease-in;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.auth-card h2 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #666;
+  font-size: 14px;
+  margin-bottom: 25px;
+}
+
+/* Inputs */
+.auth-card input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  outline: none;
+  font-size: 15px;
+  transition: 0.3s ease;
+}
+
+.auth-card input:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 4px rgba(102, 126, 234, 0.4);
+}
+
+/* Buttons */
+.btn-primary {
+  width: 100%;
+  background: #667eea;
+  color: #fff;
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-weight: bold;
+  font-size: 15px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #5a67d8;
+}
+
+/* Google Button */
+.btn-google {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  background: #fff;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px;
+  margin-top: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-google img {
+  width: 22px;
+  height: 22px;
+}
+
+.btn-google:hover {
+  background: #f8f8f8;
+}
+
+/* Divider */
+.divider {
+  display: flex;
+  align-items: center;
+  margin: 15px 0;
+}
+
+.divider span {
+  flex: 1;
+  text-align: center;
+  color: #aaa;
+  font-size: 13px;
+  position: relative;
+}
+
+.divider span::before,
+.divider span::after {
+  content: "";
+  height: 1px;
+  background: #ddd;
+  width: 40%;
+  position: absolute;
+  top: 50%;
+}
+
+.divider span::before {
+  left: 0;
+}
+
+.divider span::after {
+  right: 0;
+}
+
+/* Register link */
+.switch-text {
+  margin-top: 20px;
+  color: #444;
+  font-size: 14px;
+}
+
+.switch-text span {
+  color: #667eea;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.switch-text span:hover {
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+  .auth-card {
+    padding: 25px 20px;
+  }
+  .auth-card input,
+  .btn-primary,
+  .btn-google {
+    font-size: 14px;
+  }
+}
